@@ -26,6 +26,20 @@ I think that it has not included any of the code related to the simulations base
 
 The master rock component does not compile with it. 
 
+```
+
+    /home/appuser/envireMars/simulation/orogen/mars/tasks/EntityFakeDetection.cpp:91:17: error: 'class mars::sim::CameraSensor' has no member named 'getEntitiesInView'
+             camera->getEntitiesInView(visible_entities, minVisibleVertices);
+                     ^
+    /home/appuser/envireMars/simulation/orogen/mars/tasks/EntityFakeDetection.cpp:122:23: error: 'class mars::sim::SimEntity' has no member named 'getBoundingBox'
+             iter->second->getBoundingBox(center,
+                           ^
+    tasks/CMakeFiles/mars-tasks-gnulinux.dir/build.make:710: recipe for target 'tasks/CMakeFiles/mars-tasks-gnulinux.dir/EntityFakeDetection.cpp.o' failed
+    make[2]: *** [tasks/CMakeFiles/mars-tasks-gnulinux.dir/EntityFakeDetection.cpp.o] Error 1
+
+```
+
+
 The envire-mars rock orogen component does not compile with it either:
 
 ```
