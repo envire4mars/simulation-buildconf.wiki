@@ -1,3 +1,9 @@
+### Status
+
+#### Buildconf for Development
+
+This buildconf has been tested with Autoproj. It should contain all needed software to continue the development of the merge.
+
 #### Robot Models
 
 Works fine for Asguard and Crex. Motors were tested. Sensors not.
