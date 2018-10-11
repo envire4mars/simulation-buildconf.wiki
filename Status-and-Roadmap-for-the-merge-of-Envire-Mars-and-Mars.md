@@ -50,11 +50,11 @@ The envire-mars rock orogen component does not compile with it either:
                                                       ^
 ```
 
-### Roadmap
+### Plan
 
 1st Phase:
-- [ ] Adapt the loading of classical Mars environments
-- [ ] Adapt the mars orogen component 
+- [ ] Adapt the loading of classical Mars environments in [Anna's fork of Mars](https://github.com/annaborn/mars)
+- [ ] Adapt the mars orogen component in a branch merge_phase_1 of the [envire/simulation-orogen repo](https://github.com/envire/simulation-orogen-envire_mars)
 - [ ] Test
 - [ ] MR to mars and orogen mars
 
@@ -62,8 +62,3 @@ The envire-mars rock orogen component does not compile with it either:
 - [ ] Add the loading of MLS environments
 - [ ] Adapt the mars orogen component
 - [ ] MR to mars and orogen mars 
-
-### 1st Phase
-
-Changes for loading the environment are done in [Anna's fork of Mars](https://github.com/annaborn/mars)
-Changes for adapting the mars orogen component are done in a branch merge_phase_1 of the [envire/simulation-orogen repo](https://github.com/envire/simulation-orogen-envire_mars)
