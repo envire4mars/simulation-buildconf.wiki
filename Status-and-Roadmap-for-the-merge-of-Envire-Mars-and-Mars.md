@@ -1,5 +1,3 @@
-### Status and Roadmap for the merge of Envire Mars and Mars
-
 #### Robot Models
 
 Works fine for Asguard and Crex. Motors were tested. Sensors not.
