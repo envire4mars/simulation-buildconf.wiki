@@ -53,7 +53,7 @@ The envire-mars rock orogen component does not compile with it either:
 ### Roadmap
 
 1st Phase:
-- [ ] Adapt the loading of environments
+- [ ] Adapt the loading of classical Mars environments
 - [ ] Adapt the mars orogen component 
 - [ ] Test
 - [ ] MR to mars and orogen mars
