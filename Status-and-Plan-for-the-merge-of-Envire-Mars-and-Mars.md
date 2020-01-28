@@ -65,6 +65,6 @@ The envire-mars rock orogen component does not compile with it either:
 - [ ] MR to mars and orogen mars
 
 2nd Phase:
-- [ ] Add the loading of MLS environments
+- [ ] Add the loading of MLS environments. There is a [version of Mars developed in Entern](https://github.com/envire/simulation-envire_mars/tree/envire_managers) which handles this. 
 - [ ] Adapt the mars orogen component
 - [ ] MR to mars and orogen mars 
